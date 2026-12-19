@@ -25,9 +25,7 @@ hl.env("QT_QPA_PLATFORMTHEME", "qt6ct")
 
 hl.env("AQ_DRM_DEVICES", "/dev/dri/card1:/dev/dri/card0")
 hl.env("WLR_DRM_DEVICES", "/dev/dri/card1:/dev/dri/card0")
--- GPU & Drivers (Configured for AMD iGPU Primary + NVIDIA dGPU Offload)
---card1 = AMD (pci-0000:65:00.0), card0 = NVIDIA (pci-0000:64:00.0)
---hl.env("AQ_DRM_DEVICES", "/dev/dri/by-path/pci-0000\\:65\\:00.0-card") -- this is a amd change
+--hl.env("AQ_DRM_DEVICES", "/dev/dri/by-path/pci-0000:65:00.0-card") -- this is a amd change
 --hl.env("LIBVA_DRIVER_NAME", "radeonsi") -- this is a amd change
 --hl.env("VDPAU_DRIVER", "radeonsi") -- this is a amd change
 --hl.env("__GLX_VENDOR_LIBRARY_NAME", "mesa") -- this is a amd change
