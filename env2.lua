@@ -35,7 +35,7 @@ hl.env("GDK_DPI_SCALE", "1")
 hl.env("QT_SCALE_FACTOR", "1.5")
  
 -- Default Apps
-hl.env("BROWSER", "LibreWolf")
+hl.env("BROWSER", "libreWolf")
 
 --hl.env("LIBVA_DRIVER_NAME", "nvidia")
 --hl.env("__GLX_VENDOR_LIBRARY_NAME", "nvidia")
